@@ -1,0 +1,14 @@
+.workbuddy/tmp/
+work/*
+!work/.gitkeep
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+node_modules/
+.env
+.env.*
+.claude/*.local.json
+.DS_Store
+Thumbs.db
